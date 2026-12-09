@@ -1,0 +1,6 @@
+{
+  "name": "Cửu Tiêu Kiếm Lục",
+  "description": "Game nhập vai 3D thế giới mở lấy bối cảnh Trung Hoa cổ đại huyền huyễn kết hợp võ hiệp và tiên hiệp tu tiên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
